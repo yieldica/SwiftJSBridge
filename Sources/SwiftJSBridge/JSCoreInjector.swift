@@ -264,3 +264,12 @@ extension JSCoreInjector {
         return arg
     }
 }
+
+// MARK: - Cleanup
+
+public extension JSCoreInjector {
+    func cleanup() {
+        timerManager.invalidateAll()
+        pluginMap.removeAll()
+    }
+}
