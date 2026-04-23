@@ -33,14 +33,7 @@ public class JSCoreInjector {
     }
 
     private func injectCoreScript() {
-        guard let url = Bundle.module.url(forResource: "jscore-core", withExtension: "js"),
-              let script = try? String(contentsOf: url) else {
-            #if DEBUG
-            print("🍎 [JSCoreInjector] Failed to load jscore-core.js")
-            #endif
-            return
-        }
-        context?.evaluateScript(script)
+        context?.evaluateScript(CoreScript.source)
     }
 
     func inject(script: String, key: String) {

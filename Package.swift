@@ -10,8 +10,7 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "SwiftJSBridge",
-            resources: [.process("Assets")]
+            name: "SwiftJSBridge"
         ),
         .testTarget(
             name: "SwiftJSBridgeTests",
